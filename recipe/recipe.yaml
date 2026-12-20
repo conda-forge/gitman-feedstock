@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: gitman
-  version: "3.9.2"
+  version: "3.10"
   build_number: 0
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/gitman-${{ version }}.tar.gz
-  sha256: 9e759e93ee2248eee73750460e9bb935c6e9e95fc07baf7c355c6ea95d6d71df
+  sha256: b3d39be53ffc94f6f9d6f9cd03bc5c6160bb6b13b23d171b3b91884ea1b374a7
 
 build:
   noarch: python
